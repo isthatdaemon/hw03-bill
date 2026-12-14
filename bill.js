@@ -3,7 +3,7 @@ const billText = "87";
 const friends = 4;
 const wallet = 25;
 
-// Made in Taiwan
+// Made in Taiwan - 2 TONA's Original Replica
 const restoName = "2 კონა";
 
 // მეტი და მეტი იმპროვიზაცია ედემისგან
